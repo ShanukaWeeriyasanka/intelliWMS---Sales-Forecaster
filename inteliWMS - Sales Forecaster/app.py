@@ -8,6 +8,10 @@ Production-grade FastAPI service with:
 - 100% dynamic data-driven analytics across Executive Dashboard, Forecaster, PO Planner, and Dead Stock
 """
 
+import utils.clients
+import utils.http_session
+import utils.transport
+import utils.session
 from contextlib import asynccontextmanager
 import csv
 from datetime import date, datetime, timedelta
